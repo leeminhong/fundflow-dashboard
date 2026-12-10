@@ -6,12 +6,12 @@
     "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=10098187&menuNo=200366",
     "sourceAttachment": "s260528(5.22잔액).xlsx",
     "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/43d6fe71b57142e28389adb651a6e2de/1/a1933bbdc5b04db6b35cb88fb56c99e1.xlsx",
-    "generatedAt": "2026-12-10T03:52:56",
-    "latestDate": "2026-12-08",
+    "generatedAt": "2026-12-10T16:11:52",
+    "latestDate": "2026-12-09",
     "defaultDate": "2026-11-25",
     "unit": "조원",
     "version": 3,
-    "historyWindow": 376,
+    "historyWindow": 377,
     "freesisDbFile": "/Users/minhonglee/Documents/fundflow-dashboard/data/freesis_db.json",
     "freesisDbLastUpdated": "2026-05-28T19:16:43",
     "seibroRepoRows": 5,
@@ -851,7 +851,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "sectors": [
     "REPO",
@@ -7440,10 +7441,6 @@
       "date": "2026-11-30",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7458,10 +7455,6 @@
         "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7475,17 +7468,13 @@
         "일임 해외 주식",
         "고객예탁금"
       ],
-      "filledItemCount": 8,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
       "date": "2026-12-01",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7500,10 +7489,6 @@
         "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7517,17 +7502,13 @@
         "일임 해외 주식",
         "고객예탁금"
       ],
-      "filledItemCount": 8,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
       "date": "2026-12-02",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7542,10 +7523,6 @@
         "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7559,17 +7536,13 @@
         "일임 해외 주식",
         "고객예탁금"
       ],
-      "filledItemCount": 8,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
       "date": "2026-12-03",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7584,10 +7557,6 @@
         "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7601,17 +7570,13 @@
         "일임 해외 주식",
         "고객예탁금"
       ],
-      "filledItemCount": 8,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
       "date": "2026-12-04",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7626,10 +7591,6 @@
         "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7643,17 +7604,13 @@
         "일임 해외 주식",
         "고객예탁금"
       ],
-      "filledItemCount": 8,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
       "date": "2026-12-07",
       "isComplete": false,
       "missingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7665,15 +7622,9 @@
         "사모 해외 주식",
         "일임 국내 주식",
         "일임 해외 주식",
-        "고객예탁금",
-        "고객RP",
-        "CMA"
+        "고객예탁금"
       ],
       "pendingItems": [
-        "실세총예금",
-        "실세요구불",
-        "저축성",
-        "금전신탁",
         "공모 국내 MMF",
         "사모 국내 MMF",
         "공모 국내 채권",
@@ -7685,11 +7636,9 @@
         "사모 해외 주식",
         "일임 국내 주식",
         "일임 해외 주식",
-        "고객예탁금",
-        "고객RP",
-        "CMA"
+        "고객예탁금"
       ],
-      "filledItemCount": 6,
+      "filledItemCount": 12,
       "totalItemCount": 24
     },
     {
@@ -7737,10 +7686,56 @@
       ],
       "filledItemCount": 6,
       "totalItemCount": 24
+    },
+    {
+      "date": "2026-12-09",
+      "isComplete": false,
+      "missingItems": [
+        "실세총예금",
+        "실세요구불",
+        "저축성",
+        "금전신탁",
+        "공모 국내 MMF",
+        "사모 국내 MMF",
+        "공모 국내 채권",
+        "사모 국내 채권",
+        "일임 국내 채권",
+        "공모 국내 주식",
+        "사모 국내 주식",
+        "공모 해외 주식",
+        "사모 해외 주식",
+        "일임 국내 주식",
+        "일임 해외 주식",
+        "고객예탁금",
+        "고객RP",
+        "CMA"
+      ],
+      "pendingItems": [
+        "실세총예금",
+        "실세요구불",
+        "저축성",
+        "금전신탁",
+        "공모 국내 MMF",
+        "사모 국내 MMF",
+        "공모 국내 채권",
+        "사모 국내 채권",
+        "일임 국내 채권",
+        "공모 국내 주식",
+        "사모 국내 주식",
+        "공모 해외 주식",
+        "사모 해외 주식",
+        "일임 국내 주식",
+        "일임 해외 주식",
+        "고객예탁금",
+        "고객RP",
+        "CMA"
+      ],
+      "filledItemCount": 6,
+      "totalItemCount": 24
     }
   ],
   "summary": {
-    "latestDate": "2026-12-08",
+    "latestDate": "2026-12-09",
     "defaultDate": "2026-11-25",
     "totalLatestChange": 37.3090790515002,
     "sectorSummary": [
@@ -196649,7 +196644,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-27",
@@ -196677,7 +196672,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-27",
@@ -196705,7 +196700,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-27",
@@ -196733,7 +196728,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-27",
@@ -196789,7 +196784,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-27",
@@ -196817,7 +196812,7 @@
       "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067363&menuNo=200366",
       "sourcePageTitle": "금융시장 주요지표(12.2)",
       "sourceAttachment": "s261202(11.27잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9df2531e60a34a83910bc91954a5b86f.xlsx"
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/baa0f1bf721e48b9aac09b58bbc6ae1a/1/9109114561dc4315993b5b50d8c5d5c1.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -196831,8 +196826,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 4.456381594499946,
+      "balanceValue": 2222.6306010945,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 10,
       "isActive": true,
@@ -196842,10 +196837,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -196859,8 +196854,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -3.9333194147999864,
+      "balanceValue": 329.31254248930003,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 11,
       "isActive": true,
@@ -196870,10 +196865,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -196887,8 +196882,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 8.389701009299978,
+      "balanceValue": 1893.3180586052001,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 12,
       "isActive": true,
@@ -196898,10 +196893,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -196915,8 +196910,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -7.370077581200004,
+      "balanceValue": 511.0188190653,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 20,
       "isActive": true,
@@ -196926,10 +196921,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -196982,10 +196977,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-11-30",
@@ -197010,10 +197005,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-11-30",
       "balanceDate": "2026-11-30",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067401&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.3)",
-      "sourceAttachment": "s261203(11.30잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/994b611c28914c7da0fc7c6fc234d6d6/1/aff0aa069b5441e3bb9accce6354137c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197027,8 +197022,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -5.901563023199886,
+      "balanceValue": 2216.7290380713002,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 10,
       "isActive": true,
@@ -197038,10 +197033,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197055,8 +197050,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -2.4164077309000307,
+      "balanceValue": 326.89613475839997,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 11,
       "isActive": true,
@@ -197066,10 +197061,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197083,8 +197078,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -3.485155292300135,
+      "balanceValue": 1889.8329033128998,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 12,
       "isActive": true,
@@ -197094,10 +197089,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197111,8 +197106,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 6.460790998199955,
+      "balanceValue": 517.4796100635,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 20,
       "isActive": true,
@@ -197122,10 +197117,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197178,10 +197173,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-01",
@@ -197206,10 +197201,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-01",
       "balanceDate": "2026-12-01",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067454&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.4)",
-      "sourceAttachment": "s261204(12.1잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/1e607e2194934dd3abca7eae71659035/1/6f3dbbe0efd8466b83db1c621553ad85.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197223,8 +197218,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -2.0443236464999615,
+      "balanceValue": 2214.6847144248,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 10,
       "isActive": true,
@@ -197234,10 +197229,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197251,8 +197246,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -3.1561169045999646,
+      "balanceValue": 323.7400178538,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 11,
       "isActive": true,
@@ -197262,10 +197257,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197279,8 +197274,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 1.111793258100003,
+      "balanceValue": 1890.944696571,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 12,
       "isActive": true,
@@ -197290,10 +197285,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197307,8 +197302,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 7.692471149500087,
+      "balanceValue": 525.1720812130001,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 20,
       "isActive": true,
@@ -197318,10 +197313,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197374,10 +197369,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-02",
@@ -197402,10 +197397,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-02",
       "balanceDate": "2026-12-02",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067510&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.7)",
-      "sourceAttachment": "s261207(12.2잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/2179a53a7ba64ebc8a435aa35029bb05/1/338ce6f42d4d4269b06a024b184c54b5.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197419,8 +197414,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 2.537966387899965,
+      "balanceValue": 2217.2226808127,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 10,
       "isActive": true,
@@ -197430,10 +197425,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197447,8 +197442,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 0.8048520998999942,
+      "balanceValue": 324.5448699537,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 11,
       "isActive": true,
@@ -197458,10 +197453,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197475,8 +197470,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 1.7331142880000174,
+      "balanceValue": 1892.677810859,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 12,
       "isActive": true,
@@ -197486,10 +197481,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197503,8 +197498,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 0.15603798109991476,
+      "balanceValue": 525.3281191940999,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 20,
       "isActive": true,
@@ -197514,10 +197509,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197531,7 +197526,7 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": -1.911,
+      "changeValue": 40.309,
       "balanceValue": 312.309,
       "link": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/repo/BIP_CNTS09001V.xml&menuNo=233",
       "displayOrder": 65,
@@ -197570,10 +197565,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-03",
@@ -197598,10 +197593,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-03",
       "balanceDate": "2026-12-03",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067563&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.8)",
-      "sourceAttachment": "s261208(12.3잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f1dc485bd8af4893a6aa67a258ea172e/1/34dd5791e7cc4a0e808426b2f2ba772c.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197615,8 +197610,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -0.8537491101004183,
+      "balanceValue": 2216.3689317025996,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 10,
       "isActive": true,
@@ -197626,10 +197621,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197643,8 +197638,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": -1.6352524772000034,
+      "balanceValue": 322.9096174765,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 11,
       "isActive": true,
@@ -197654,10 +197649,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197671,8 +197666,8 @@
       "includeInTotal": false,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 0.781503367099911,
+      "balanceValue": 1893.4593142260999,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 12,
       "isActive": true,
@@ -197682,10 +197677,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197699,8 +197694,8 @@
       "includeInTotal": true,
       "requiredForComplete": true,
       "showInHeatmap": true,
-      "changeValue": null,
-      "balanceValue": null,
+      "changeValue": 0.25334456930002197,
+      "balanceValue": 525.5814637633999,
       "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
       "displayOrder": 20,
       "isActive": true,
@@ -197710,10 +197705,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197766,10 +197761,10 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-04",
@@ -197794,10 +197789,122 @@
       "sourceUnit": "억원",
       "changeDate": "2026-12-04",
       "balanceDate": "2026-12-04",
-      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067600&menuNo=200366",
-      "sourcePageTitle": "금융시장 주요지표(12.9)",
-      "sourceAttachment": "s261209(12.4잔액).xlsx",
-      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/0eaa3d20710843d18962820286368d9b/1/0d57c86c28af48b8bc3e6ab383325b7e.xlsx"
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
+      "date": "2026-12-07",
+      "sector": "은행",
+      "groupName": "실세총예금",
+      "itemCode": "BANK_TOTAL_DEPOSIT",
+      "itemName": "실세총예금",
+      "parentCode": null,
+      "level": 1,
+      "itemType": "raw",
+      "includeInTotal": true,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 0.2275943575002253,
+      "balanceValue": 2216.5965260600997,
+      "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
+      "displayOrder": 10,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "실 세 총 예 금",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
+      "date": "2026-12-07",
+      "sector": "은행",
+      "groupName": "실세요구불",
+      "itemCode": "BANK_DEMAND_DEPOSIT",
+      "itemName": "실세요구불",
+      "parentCode": "BANK_TOTAL_DEPOSIT",
+      "level": 2,
+      "itemType": "raw",
+      "includeInTotal": false,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 3.3677738727999853,
+      "balanceValue": 326.2773913493,
+      "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
+      "displayOrder": 11,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "실세요구불",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
+      "date": "2026-12-07",
+      "sector": "은행",
+      "groupName": "저축성",
+      "itemCode": "BANK_SAVINGS_DEPOSIT",
+      "itemName": "저축성",
+      "parentCode": "BANK_TOTAL_DEPOSIT",
+      "level": 2,
+      "itemType": "raw",
+      "includeInTotal": false,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": -3.140179515299946,
+      "balanceValue": 1890.3191347108,
+      "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
+      "displayOrder": 12,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "저 축 성",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
+      "date": "2026-12-07",
+      "sector": "은행",
+      "groupName": "금전신탁",
+      "itemCode": "BANK_MONEY_TRUST",
+      "itemName": "금전신탁",
+      "parentCode": null,
+      "level": 1,
+      "itemType": "raw",
+      "includeInTotal": true,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 4.47008128150003,
+      "balanceValue": 530.0515450449,
+      "link": "https://www.bok.or.kr/portal/bbs/P0002018/list.do?menuNo=200366",
+      "displayOrder": 20,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "금  전  신  탁",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
     },
     {
       "date": "2026-12-07",
@@ -197828,6 +197935,62 @@
       "sourceAttachmentUrl": ""
     },
     {
+      "date": "2026-12-07",
+      "sector": "증권",
+      "groupName": "고객RP",
+      "itemCode": "SEC_CUSTOMER_RP",
+      "itemName": "고객RP",
+      "parentCode": null,
+      "level": 1,
+      "itemType": "raw",
+      "includeInTotal": true,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 0.172,
+      "balanceValue": 109.571,
+      "link": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/repo/BIP_CNTS09001V.xml&menuNo=233",
+      "displayOrder": 80,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "대고객RP매도",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
+      "date": "2026-12-07",
+      "sector": "증권",
+      "groupName": "CMA",
+      "itemCode": "SEC_CMA",
+      "itemName": "CMA",
+      "parentCode": null,
+      "level": 1,
+      "itemType": "raw",
+      "includeInTotal": true,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 0.8505,
+      "balanceValue": 102.4132,
+      "link": "https://freesis.kofia.or.kr/stat/FreeSIS.do?parentDivId=MSIS10000000000000&serviceId=STATSCU0100000060",
+      "displayOrder": 90,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "한국은행 일일 금융시장 주요지표",
+      "sourceLabel": "C   M   A",
+      "sourceUnit": "억원",
+      "changeDate": "2026-12-07",
+      "balanceDate": "2026-12-07",
+      "sourcePageUrl": "https://www.bok.or.kr/portal/bbs/P0002018/view.do?nttId=11067645&menuNo=200366",
+      "sourcePageTitle": "금융시장 주요지표(11.30~12.7잔액 포함_12.10)",
+      "sourceAttachment": "O_s261210(11.30~12.7잔액).xlsx",
+      "sourceAttachmentUrl": "https://www.bok.or.kr/fileSrc/portal/f3707fc9be7c4f6c94804c92eb6ba41f/1/f37a54425f5a4ede852d2d02943fee19.xlsx"
+    },
+    {
       "date": "2026-12-08",
       "sector": "REPO",
       "groupName": "기관RP",
@@ -197850,6 +198013,34 @@
       "sourceUnit": "십억원",
       "changeDate": "2026-12-08",
       "balanceDate": "2026-12-08",
+      "sourcePageUrl": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/repo/BIP_CNTS09001V.xml&menuNo=233",
+      "sourcePageTitle": "SEIBro Repo 시장현황",
+      "sourceAttachment": "",
+      "sourceAttachmentUrl": ""
+    },
+    {
+      "date": "2026-12-09",
+      "sector": "REPO",
+      "groupName": "기관RP",
+      "itemCode": "REPO_INTERBANK",
+      "itemName": "기관RP",
+      "parentCode": null,
+      "level": 1,
+      "itemType": "raw",
+      "includeInTotal": true,
+      "requiredForComplete": true,
+      "showInHeatmap": true,
+      "changeValue": 1.341,
+      "balanceValue": 312.328,
+      "link": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/repo/BIP_CNTS09001V.xml&menuNo=233",
+      "displayOrder": 65,
+      "isActive": true,
+      "hasSourceMapping": true,
+      "source": "SEIBro 일별거래현황",
+      "sourceLabel": "잔고금액",
+      "sourceUnit": "십억원",
+      "changeDate": "2026-12-09",
+      "balanceDate": "2026-12-09",
       "sourcePageUrl": "https://seibro.or.kr/websquare/control.jsp?w2xPath=/IPORTAL/user/repo/BIP_CNTS09001V.xml&menuNo=233",
       "sourcePageTitle": "SEIBro Repo 시장현황",
       "sourceAttachment": "",
